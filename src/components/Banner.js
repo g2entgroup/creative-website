@@ -15,7 +15,7 @@ const Banner = () => {
 
             <Container>
                 <img src="img/shapes/banner-shapes-1-3.png" alt="" className="banner-one__shape-moc-1"/>
-                <Row>
+                <Row className="align-items-center">
                     <Col lg={7}>
                         <div className="banner-one__content">
                             <p className="banner-one__tag-line">Welcome to Creative<a href="https://news.creativeplatform.xyz/">🎉 Latest News</a></p>
@@ -24,9 +24,25 @@ const Banner = () => {
                             <a href="#features" data-target="#features" className="thm-btn banner-one__btn scroll-to-target">Explore More</a>
                         </div>
                     </Col>
+                    <Col lg={5} className="mt-4 mt-lg-0">
+                        <div className="ratio ratio-16x9 bg-dark">
+                            <iframe
+                                src="https://www.youtube.com/embed/wezC_WwtT0o?playsinline=1"
+                                title="All In (Official Music Video)"
+                                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerPolicy="strict-origin-when-cross-origin"
+                                allowFullScreen
+                            />
+                        </div>
+                        <a
+                            className="d-inline-block mt-2 text-white text-decoration-underline"
+                            href="https://tv.creativeplatform.xyz/discover/202611302216551184caa996390ef0"
+                        >
+                            Watch on Creative TV
+                        </a>
+                    </Col>
                 </Row>
-                    <iframe width="400" height="480" src="https://lvpr.tv?v=51e1yompddbkraan" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" sandbox="allow-scripts allow-same-origin" className="banner-one__moc" />
-                </Container>
+            </Container>
         </section>
     )
 }
