@@ -7,6 +7,13 @@ const config = {
   tagline: 'The Stage is YOURS',
   url: 'https://creativeplatform.xyz',
   baseUrl: '/',
+  scripts: [
+    {
+      src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7793099436624372',
+      async: true,
+      crossorigin: 'anonymous',
+    },
+  ],
   onBrokenLinks: 'throw',
   markdown: {
     hooks: {
