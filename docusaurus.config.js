@@ -290,6 +290,10 @@ const config = {
             title: 'Community',
             items: [
               {
+                label: 'Team',
+                to: '/team',
+              },
+              {
                 label: 'Farcaster',
                 href: 'https://farcaster.xyz/thecreative.eth',
               },

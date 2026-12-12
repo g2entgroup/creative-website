@@ -12,6 +12,7 @@ const SITE_SECTIONS = [
       {label: 'Fans', to: '/fans'},
       {label: 'Brands', to: '/brands'},
       {label: 'How it Works', to: '/how-it-works'},
+      {label: 'Team', to: '/team'},
       {label: 'SMS Opt-In', to: '/sms'},
     ],
   },
