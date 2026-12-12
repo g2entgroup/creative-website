@@ -298,6 +298,10 @@ const config = {
                 href: 'https://www.instagram.com/creativecrtv',
               },
               {
+                label: 'LinkedIn',
+                href: 'https://www.linkedin.com/company/creativeplatform',
+              },
+              {
                 label: 'Discord',
                 href: 'https://discord.com/servers/creative-779364937503604777',
               },
