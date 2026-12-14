@@ -55,8 +55,9 @@ export default function Creators() {
 
             <div className="creators-page__section creators-page__section--upgrade">
               <h2 className="creators-page__section-title">
-                Upgrade to the Creator Membership ($10/Month)
+                Legacy Creator Membership
               </h2>
+              <p>New signups for this legacy membership are paused.</p>
               <ul className="creators-page__features-list">
                 <li className="creators-page__feature-item">
                   <FontAwesomeIcon icon={faCheckCircle} className="creators-page__check-icon" />

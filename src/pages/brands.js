@@ -46,8 +46,9 @@ export default function Brands() {
 
             <div className="brands-page__section brands-page__section--upgrade">
               <h2 className="brands-page__section-title">
-                Brand Membership ($1,000/Month)
+                Legacy Brand Membership
               </h2>
+              <p>New signups for this legacy membership are paused.</p>
               <ul className="brands-page__features-list">
                 <li className="brands-page__feature-item">
                   <FontAwesomeIcon icon={faCheckCircle} className="brands-page__check-icon" />

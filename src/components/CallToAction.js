@@ -11,8 +11,8 @@ const CallToAction = () => {
                 <div className="cta-one__circle-3"></div>
                 <div className="cta-one__content text-center">
                     <h3>Try Creative Today &amp; <br/> Experience Endless Possibilities</h3>
-                    <p>Join innovative brands using Creative to boost growth and engagement.</p>
-                    <a href="https://app.unlock-protocol.com/checkout?id=cac7160c-260b-467b-9012-0864039df0e3" target="_blank" rel="noopener noreferrer" className="thm-btn cta-one__btn">Supercharge Your Business</a>
+                    <p>Discover music, shows, and live streams from independent creators.</p>
+                    <a href="https://tv.creativeplatform.xyz/" target="_blank" rel="noopener noreferrer" className="thm-btn cta-one__btn">Explore Creative TV</a>
                 </div>
             </Container>
         </section>
