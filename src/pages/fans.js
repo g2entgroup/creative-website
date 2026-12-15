@@ -52,8 +52,9 @@ export default function Fans() {
 
             <div className="fans-page__section fans-page__section--upgrade">
               <h2 className="fans-page__section-title">
-                Upgrade to the Professional Membership ($100/Month)
+                Legacy Professional Membership
               </h2>
+              <p>New signups for this legacy membership are paused.</p>
               <ul className="fans-page__features-list">
                 <li className="fans-page__feature-item">
                   <FontAwesomeIcon icon={faCheckCircle} className="fans-page__check-icon" />

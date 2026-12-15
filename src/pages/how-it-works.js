@@ -120,9 +120,9 @@ export default function HowItWorks() {
     },
     {
       number: 2,
-      title: "Choose Your Role (Unlock Your Key)",
-      simple: "Pick your role: Creator, Fan, or Brand. Your membership key stays with you as you grow. Comment on the shows and music you love and join the conversation in the feed.",
-      tech: "Memberships are issued through Unlock Protocol as NFT Keys you control—not just a recurring login. Start free or upgrade into a Creator, Fan (Professional), or Brand membership, each with its own access and tools. Social feeds and comments on videos, music, and posts are powered by Lens Protocol so fans engage in-product—not only on third-party chat apps.",
+      title: "Explore as a Creator, Fan, or Brand",
+      simple: "Explore Creative Platform as a Creator, Fan, or Brand. Comment on the shows and music you love and join the conversation in the feed. New signups for legacy paid memberships are paused.",
+      tech: "Legacy paid memberships were issued through Unlock Protocol as NFT keys. New signups for these memberships are paused. Social feeds and comments on videos, music, and posts are powered by Lens Protocol so fans engage in-product—not only on third-party chat apps.",
       protocols: ["Unlock Protocol", "Lens"]
     },
     {
