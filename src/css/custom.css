@@ -6418,3 +6418,14 @@ a.creative-family-link svg[class*='iconExternalLink'] {
   white-space: nowrap;
   border: 0;
 }
+
+/* The announcement keeps its own colors regardless of the site theme. */
+.theme-announcement-bar button.close {
+  color: inherit;
+  opacity: 1;
+}
+
+.theme-announcement-bar button.close:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

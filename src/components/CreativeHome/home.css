@@ -713,3 +713,18 @@
     justify-self: end;
   }
 }
+
+/* Apps and FAQ sit directly on the dark-theme main surface. */
+html[data-theme='dark'] .creative-home #apps > h2,
+html[data-theme='dark'] .creative-home #faq,
+html[data-theme='dark'] .creative-home #faq h2,
+html[data-theme='dark'] .creative-home #faq summary,
+html[data-theme='dark'] .creative-home #faq p,
+html[data-theme='dark'] .creative-home #faq a {
+  color: #faf9f3;
+}
+
+html[data-theme='dark'] .creative-home #faq :is(summary, a):focus-visible {
+  outline-color: var(--gold);
+  box-shadow: none;
+}
