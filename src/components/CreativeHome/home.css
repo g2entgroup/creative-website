@@ -694,3 +694,22 @@
     color: var(--ink);
   }
 }
+
+@media (min-width: 741px) {
+  .creative-home > header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 12px;
+  }
+
+  .creative-home > header > nav {
+    grid-column: 2;
+    justify-self: center;
+    gap: clamp(12px, 2.6vw, 40px);
+  }
+
+  .creative-home > header > .btn {
+    grid-column: 3;
+    justify-self: end;
+  }
+}

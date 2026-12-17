@@ -155,7 +155,7 @@ const config = {
       announcementBar: {
         id: 'creative_ai_founders_preorder',
         content:
-          'Meet the Creative AI device. <strong><a href="https://agents.creativeplatform.xyz/#founders">Pre-order now for $249</a></strong>',
+          'Meet the Creative AI device. <strong><a href="https://agents.creativeplatform.xyz/#founders" target="_blank" rel="noopener noreferrer" aria-label="Pre-order now for $249 (opens in a new tab)">Pre-order now for $249</a></strong>',
         backgroundColor: '#2B1A20',
         textColor: '#52F761',
         isCloseable: true,
@@ -190,6 +190,8 @@ const config = {
           {
             href: 'https://news.creativeplatform.xyz/subscribe',
             label: 'News',
+            className: 'creative-family-link',
+            'aria-label': 'News (opens in a new tab)',
             position: 'right',
           },
           {
@@ -252,6 +254,8 @@ const config = {
               {
                 label: 'Blog',
                 href: 'https://blog.creativeplatform.xyz',
+                className: 'creative-family-link',
+                'aria-label': 'Blog (opens in a new tab)',
               },
               {
                 label: 'Sitemap',

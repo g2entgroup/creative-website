@@ -1,6 +1,7 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
+import SiteLink from '../components/SiteLink';
 import {Container} from 'react-bootstrap';
 
 const SITE_SECTIONS = [
@@ -64,9 +65,9 @@ function SitemapLink({link}) {
   if (link.href) {
     return (
       <li>
-        <a href={link.href} target="_blank" rel="noopener noreferrer">
+        <SiteLink href={link.href}>
           {link.label}
-        </a>
+        </SiteLink>
       </li>
     );
   }

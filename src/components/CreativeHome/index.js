@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { bindHomepageInteractions } from './interactions';
 import './home.css';
+import SiteLink from '../SiteLink';
 
 export default function CreativeHome() {
   const root = useRef(null);
@@ -9,14 +10,14 @@ export default function CreativeHome() {
     <div className="creative-home" id="top" ref={root}>
       <header>
         <nav id="homepage-nav" aria-label="Homepage sections">
-          <a href={'#apps'}>Apps</a>
-          <a href={'#read'}>{'News & Books'}</a>
-          <a href={'#creative-ai'}>Creative AI</a>
-          <a href={'#faq'}>FAQ</a>
+          <SiteLink href={'#apps'}>Apps</SiteLink>
+          <SiteLink href={'#read'}>{'News & Books'}</SiteLink>
+          <SiteLink href={'#creative-ai'}>Creative AI</SiteLink>
+          <SiteLink href={'#faq'}>FAQ</SiteLink>
         </nav>
-        <a className={'btn'} href={'https://tv.creativeplatform.xyz'}>
+        <SiteLink className={'btn'} href={'https://tv.creativeplatform.xyz'}>
           Launch Creative TV
-        </a>
+        </SiteLink>
         <button
           aria-label="Homepage sections menu"
           aria-expanded={'false'}
@@ -41,13 +42,13 @@ export default function CreativeHome() {
             work.
           </p>
           <div className={'actions'}>
-            <a className={'btn'} href={'https://tv.creativeplatform.xyz'}>
+            <SiteLink className={'btn'} href={'https://tv.creativeplatform.xyz'}>
               <span className={'play'} />
               Launch Creative TV
-            </a>
-            <a className={'btn outline'} href={'#apps'}>
+            </SiteLink>
+            <SiteLink className={'btn outline'} href={'#apps'}>
               Explore apps
-            </a>
+            </SiteLink>
           </div>
         </div>
         <section id={'apps'}>
@@ -66,7 +67,7 @@ export default function CreativeHome() {
                 Turn a song idea or a few lines of lyrics into AI-generated
                 clips for your next music video.
               </p>
-              <a href={'https://create.creativeplatform.xyz'}>Open Pixels</a>
+              <SiteLink href={'https://create.creativeplatform.xyz'}>Open Pixels</SiteLink>
             </article>
             <article data-app={'tv'}>
               <svg viewBox={'0 0 64 64'} aria-hidden={'true'}>
@@ -78,7 +79,7 @@ export default function CreativeHome() {
                 Publish your latest video, stream a live show, or discover
                 independent artists beyond your usual playlist.
               </p>
-              <a href={'https://tv.creativeplatform.xyz'}>Watch Creative TV</a>
+              <SiteLink href={'https://tv.creativeplatform.xyz'}>Watch Creative TV</SiteLink>
             </article>
             <article data-app={'finance'}>
               <svg viewBox={'0 0 64 64'} aria-hidden={'true'}>
@@ -94,7 +95,7 @@ export default function CreativeHome() {
                 Follow your royalties, manage collaborator payouts, and withdraw
                 earnings to your bank.
               </p>
-              <a href={'https://finance.creativeplatform.xyz'}>Open Finance</a>
+              <SiteLink href={'https://finance.creativeplatform.xyz'}>Open Finance</SiteLink>
             </article>
             <article data-app={'mixtape'}>
               <svg viewBox={'0 0 64 64'} aria-hidden={'true'}>
@@ -108,7 +109,7 @@ export default function CreativeHome() {
                 Find songs worth passing on. Make a mix around a feeling, give
                 it a name, and share it.
               </p>
-              <a href={'https://mixtape.creativeplatform.xyz'}>Open Mixtape</a>
+              <SiteLink href={'https://mixtape.creativeplatform.xyz'}>Open Mixtape</SiteLink>
             </article>
           </div>
         </section>
@@ -164,12 +165,12 @@ export default function CreativeHome() {
             <div>
               <p className={'eyebrow'}>For creators</p>
               <h3>Make your work. Build your audience.</h3>
-              <a
+              <SiteLink
                 className={'section-link'}
                 href={'https://tv.creativeplatform.xyz/'}
               >
                 Explore Creative TV
-              </a>
+              </SiteLink>
             </div>
             <div>
               <p>
@@ -196,12 +197,12 @@ export default function CreativeHome() {
             <div>
               <p className={'eyebrow'}>For fans</p>
               <h3>Find your next favorite artist.</h3>
-              <a
+              <SiteLink
                 className={'section-link'}
                 href={'https://mixtape.creativeplatform.xyz/'}
               >
                 Explore Mixtape
-              </a>
+              </SiteLink>
             </div>
             <div>
               <p>
@@ -357,16 +358,16 @@ export default function CreativeHome() {
                 How our team used Creative Pixels to make its first music video.
               </p>
               <div className={'editorial-links'}>
-                <a
+                <SiteLink
                   href={
                     'https://news.creativeplatform.xyz/posts/all-in-we-made-the-first-one-ourselves'
                   }
                 >
                   Read the story
-                </a>
-                <a href={'https://news.creativeplatform.xyz/'}>
+                </SiteLink>
+                <SiteLink href={'https://news.creativeplatform.xyz/'}>
                   Browse Dear Creative
-                </a>
+                </SiteLink>
               </div>
             </article>
             <article>
@@ -376,9 +377,9 @@ export default function CreativeHome() {
                 A look at how AI and Web3 could change what fashion designers
                 make and what they own.
               </p>
-              <a href={'https://books.creativeplatform.xyz/'}>
+              <SiteLink href={'https://books.creativeplatform.xyz/'}>
                 Explore the book
-              </a>
+              </SiteLink>
             </article>
           </div>
         </section>
@@ -417,12 +418,12 @@ export default function CreativeHome() {
                   alt="Illustration of the Creative AI pocket device, showing Creative Assistant, Creative TV, and Mixtape."
                 />
                 <div className="ai-cta-row">
-                  <a
+                  <SiteLink
                     className={'btn ai-cta'}
                     href={'https://agents.creativeplatform.xyz/'}
                   >
                     Explore the Creative AI device
-                  </a>
+                  </SiteLink>
                 </div>
               </div>
               <p>
@@ -443,9 +444,9 @@ export default function CreativeHome() {
                 {
                   'Independent artists, filmmakers, and labels can share their work. Fans and music curators can watch releases and live shows on '
                 }
-                <a href={'https://tv.creativeplatform.xyz/'}>Creative TV</a>
+                <SiteLink href={'https://tv.creativeplatform.xyz/'}>Creative TV</SiteLink>
                 {' or discover, make, and share playlists on '}
-                <a href={'https://mixtape.creativeplatform.xyz/'}>Mixtape</a>.
+                <SiteLink href={'https://mixtape.creativeplatform.xyz/'}>Mixtape</SiteLink>.
               </p>
             </details>
             <details>

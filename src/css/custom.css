@@ -6401,3 +6401,20 @@ html[data-theme='dark'] .sms-page__success-text {
 		min-height: 24px;
 	}
 }
+
+/* Subsidiary Creative sites open separately, but are not off-brand links. */
+a.creative-family-link svg[class*='iconExternalLink'] {
+  display: none;
+}
+
+.creative-link-new-tab {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

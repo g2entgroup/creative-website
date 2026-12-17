@@ -1,3 +1,4 @@
+import SiteLink from '../components/SiteLink';
 import React, { useState, useEffect, useRef } from 'react';
 import Layout from '@theme/Layout';
 import { Container } from 'react-bootstrap';
@@ -242,8 +243,8 @@ export default function HowItWorks() {
             <div className="how-it-works-page__cta">
               <h2 className="how-it-works-page__cta-title">Ready to get started?</h2>
               <div className="how-it-works-page__cta-buttons">
-                <a href="https://tv.creativeplatform.xyz" className="thm-btn how-it-works-page__cta-btn">Visit Creative TV</a>
-                <a href="https://finance.creativeplatform.xyz" className="thm-btn how-it-works-page__cta-btn">Earn More with Creative Finance</a>
+                <SiteLink href="https://tv.creativeplatform.xyz" className="thm-btn how-it-works-page__cta-btn">Visit Creative TV</SiteLink>
+                <SiteLink href="https://finance.creativeplatform.xyz" className="thm-btn how-it-works-page__cta-btn">Earn More with Creative Finance</SiteLink>
               </div>
             </div>
           </div>
