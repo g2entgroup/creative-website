@@ -388,7 +388,10 @@ export default function CreativeHome() {
           </div>
         </section>
         <section id={'about'}>
-          <h2>Why we built Creative</h2>
+          <h2 aria-label="Why we built CREATIVE">
+            Why we built
+            <img className="about-wordmark" src="/img/creative-home/creative.svg" width={6459} height={700} alt="" />
+          </h2>
           <p>
             Independent artists often handle everything from directing videos to
             paying collaborators. We built Creative to bring those jobs together

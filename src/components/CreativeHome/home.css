@@ -706,3 +706,11 @@
 #__docusaurus:has(> .creative-home-layout) > nav.navbar {
   display: none;
 }
+
+.creative-home #about .about-wordmark {
+  display: block;
+  width: min(100%, 6em);
+  height: auto;
+  margin-top: 0.15em;
+  filter: brightness(0) invert(1);
+}
