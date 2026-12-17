@@ -59,7 +59,7 @@ export default function CreativeHome() {
               <h3>Creative Pixels</h3>
               <p>
                 Turn a song idea or a few lines of lyrics into AI-generated
-                clips for your next music video. Available in desktop browsers only.
+                clips for your next music video. Desktop Chrome only.
               </p>
               <SiteLink href={'https://create.creativeplatform.xyz'}>Open Pixels</SiteLink>
             </article>
