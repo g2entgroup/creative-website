@@ -205,9 +205,6 @@
   border-top: 1px solid #bbb;
   font-size: 0.9rem;
 }
-.creative-home header button {
-  display: none;
-}
 @media (max-width: 900px) {
   .creative-home .hero {
     padding: 55px 5%;
@@ -229,37 +226,28 @@
   }
 }
 @media (max-width: 740px) {
-  .creative-home header {
-    height: 68px;
-    gap: 12px;
-    position: relative;
-    z-index: 2;
+  .creative-home > header {
+    height: auto;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding-block: 10px 12px;
   }
-  .creative-home header .btn {
-    margin-left: auto;
-    height: 38px;
+  .creative-home > header > nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 0 clamp(10px, 3vw, 22px);
+  }
+  .creative-home > header > nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .creative-home > header > .btn {
+    height: 44px;
     font-size: 0.83rem;
     padding: 0 14px;
-  }
-  .creative-home header button {
-    display: block;
-    border: none;
-    background: transparent;
-    font-size: 24px;
-    padding: 4px;
-  }
-  .creative-home nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    background: #faf9f3;
-    width: 100%;
-    padding: 22px;
-    gap: 24px;
-  }
-  .creative-home nav.open {
-    display: grid;
   }
   .creative-home .hero {
     padding: 56vw 5% 36px;
@@ -307,19 +295,6 @@
     padding: 24px 5%;
     gap: 20px;
     flex-wrap: wrap;
-  }
-}
-@media (max-width: 460px) {
-  .creative-home header {
-    gap: 6px;
-    padding: 0 3%;
-  }
-  .creative-home header .btn {
-    padding: 0 9px;
-    font-size: 0.78rem;
-  }
-  .creative-home header button {
-    padding: 1px;
   }
 }
 /* Keep the four main apps equally prominent, without overflowing on mobile. */
@@ -689,14 +664,6 @@
 /* The sticky site navbar sits above these homepage links. */
 .creative-home section[id] {
   scroll-margin-top: calc(var(--ifm-navbar-height, 60px) + 12px);
-}
-@media (max-width: 740px) {
-  .creative-home header button {
-    order: -1;
-    min-width: 44px;
-    min-height: 44px;
-    color: var(--ink);
-  }
 }
 
 @media (min-width: 741px) {
