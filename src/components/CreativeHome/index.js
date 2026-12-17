@@ -424,14 +424,14 @@ export default function CreativeHome() {
                 }
               </p>
             </div>
-            <div>
-              <a
-                className={'btn ai-cta'}
-                href={'https://agents.creativeplatform.xyz/'}
-              >
-                Explore the Creative AI device
-              </a>
-            </div>
+          </div>
+          <div className="ai-cta-row">
+            <a
+              className={'btn ai-cta'}
+              href={'https://agents.creativeplatform.xyz/'}
+            >
+              Explore the Creative AI device
+            </a>
           </div>
         </section>
         <section id={'faq'}>

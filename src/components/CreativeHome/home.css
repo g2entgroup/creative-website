@@ -686,3 +686,9 @@
     object-fit: cover;
   }
 }
+
+.creative-home #creative-ai .ai-cta-row {
+  grid-column: 1 / -1;
+  display: grid;
+  justify-items: center;
+}
