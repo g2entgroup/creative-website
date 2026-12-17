@@ -153,9 +153,9 @@ const config = {
         //... other Algolia params
       },
       announcementBar: {
-        id: 'support_us',
+        id: 'creative_ai_founders_preorder',
         content:
-          'Creative Platform for creators, fans and brands.<strong><a target="_blank" rel="noopener noreferrer" href="https://tv.creativeplatform.xyz"> Launch Creative TV</a></strong>',
+          'Meet the Creative AI device. <strong><a href="https://agents.creativeplatform.xyz/#founders">Pre-order now for $249</a></strong>',
         backgroundColor: '#2B1A20',
         textColor: '#52F761',
         isCloseable: true,
