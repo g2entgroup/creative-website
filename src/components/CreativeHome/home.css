@@ -701,3 +701,22 @@
   justify-content: center;
   width: 100%;
 }
+
+/* The homepage has its own header; keep the shared nav on all other pages. */
+#__docusaurus:has(> .creative-home-layout) > nav.navbar {
+  display: none;
+}
+
+.creative-home #about .about-wordmark {
+  display: block;
+  width: min(100%, 6em);
+  height: auto;
+  margin-top: 0.15em;
+  filter: brightness(0) invert(1);
+}
+
+/* The founder section uses the same dark brand panel in both themes. */
+.creative-home #about h2,
+.creative-home #about p {
+  color: #faf9f3;
+}
