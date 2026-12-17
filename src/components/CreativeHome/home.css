@@ -714,3 +714,9 @@
   margin-top: 0.15em;
   filter: brightness(0) invert(1);
 }
+
+/* The founder section uses the same dark brand panel in both themes. */
+.creative-home #about h2,
+.creative-home #about p {
+  color: #faf9f3;
+}
