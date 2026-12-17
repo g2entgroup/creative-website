@@ -44,7 +44,9 @@ export default function CreativeHome() {
           </div>
         </div>
         <section id={'apps'}>
-          <h2>One platform. Multiple apps.</h2>
+          <h2>
+            One platform. <span className="apps-heading-second-line">Multiple apps.</span>
+          </h2>
           <div className={'grid'}>
             <article data-app={'pixels'}>
               <svg viewBox={'0 0 64 64'} aria-hidden={'true'}>
@@ -57,7 +59,7 @@ export default function CreativeHome() {
               <h3>Creative Pixels</h3>
               <p>
                 Turn a song idea or a few lines of lyrics into AI-generated
-                clips for your next music video.
+                clips for your next music video. Desktop Chrome only.
               </p>
               <SiteLink href={'https://create.creativeplatform.xyz'}>Open Pixels</SiteLink>
             </article>
