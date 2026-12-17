@@ -18,14 +18,6 @@ export default function CreativeHome() {
         <SiteLink className={'btn'} href={'https://tv.creativeplatform.xyz'}>
           Launch Creative TV
         </SiteLink>
-        <button
-          aria-label="Homepage sections menu"
-          aria-expanded={'false'}
-          aria-controls="homepage-nav"
-          type={'button'}
-        >
-          ☰
-        </button>
       </header>
       <main>
         <div className={'hero'}>
