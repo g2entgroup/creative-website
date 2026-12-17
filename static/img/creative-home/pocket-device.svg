@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <title>Creative AI pocket device, illustrated from the rollout mockup</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101422"/><stop offset="1" stop-color="#171324"/>
+    </linearGradient>
+    <radialGradient id="pink"><stop stop-color="#ec407a" stop-opacity=".58"/><stop offset="1" stop-color="#ec407a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blue"><stop stop-color="#635bff" stop-opacity=".62"/><stop offset="1" stop-color="#635bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb" cx=".28" cy=".23" r=".85"><stop stop-color="#b5f2ff"/><stop offset=".4" stop-color="#49b8fc"/><stop offset=".72" stop-color="#4269fa"/><stop offset="1" stop-color="#42249f"/></radialGradient>
+    <linearGradient id="edge" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#7990aa"/><stop offset=".45" stop-color="#363e54"/><stop offset="1" stop-color="#556076"/></linearGradient>
+    <linearGradient id="mic"><stop stop-color="#5262e5"/><stop offset="1" stop-color="#864be7"/></linearGradient>
+  </defs>
+  <rect width="640" height="420" rx="24" fill="url(#bg)"/>
+  <ellipse cx="217" cy="242" rx="185" ry="152" fill="url(#pink)"/>
+  <ellipse cx="399" cy="165" rx="204" ry="160" fill="url(#blue)"/>
+  <rect x="223" y="35" width="198" height="344" rx="38" fill="#070910" opacity=".45"/>
+  <rect x="413" y="113" width="4" height="37" rx="2" fill="#8994ad"/>
+  <rect x="224" y="25" width="191" height="365" rx="32" fill="#090b13" stroke="url(#edge)" stroke-width="3"/>
+  <circle cx="320" cy="41" r="4" fill="#182233" stroke="#485572"/>
+  <rect x="236" y="53" width="167" height="320" rx="21" fill="#0d111c" stroke="#323b51"/>
+  <g font-family="Arial, sans-serif" fill="#f5f6fc">
+    <circle cx="252" cy="77" r="3" fill="#58dfb6"/>
+    <text x="262" y="81" font-size="12" font-weight="700">Creative AI</text>
+    <rect x="247" y="94" width="145" height="23" rx="11" fill="#172143" stroke="#3955a2"/>
+    <text x="319.5" y="109" font-size="9.5" font-weight="700" text-anchor="middle">Creative Assistant</text>
+    <rect x="247" y="123" width="69" height="19" rx="9.5" fill="#141b2d" stroke="#34415d"/>
+    <rect x="323" y="123" width="69" height="19" rx="9.5" fill="#141b2d" stroke="#34415d"/>
+    <text x="281.5" y="136" font-size="8.5" text-anchor="middle" fill="#c4cce1">Creative TV</text>
+    <text x="357.5" y="136" font-size="8.5" text-anchor="middle" fill="#c4cce1">Mixtape</text>
+    <rect x="247" y="153" width="145" height="170" rx="16" fill="#0a0e1a" stroke="#262e45"/>
+    <ellipse cx="320" cy="208" rx="55" ry="46" fill="url(#blue)"/>
+    <circle cx="320" cy="208" r="30" fill="url(#orb)"/>
+    <path d="M295 217c9-33 37-33 51-10M311 181c-17 19-4 45 23 50" fill="none" stroke="#d6f8ff" stroke-width="1.3" opacity=".55"/>
+    <text x="319.5" y="263" font-size="11" font-weight="700" text-anchor="middle">Creative Assistant</text>
+    <rect x="277" y="277" width="85" height="24" rx="12" fill="url(#mic)"/>
+    <text x="319.5" y="293" font-size="9.5" font-weight="700" text-anchor="middle">Tap to speak</text>
+    <rect x="247" y="334" width="145" height="22" rx="11" fill="#171d2e" stroke="#34415d"/>
+    <text x="257" y="348.5" font-size="9.5" fill="#c4cce1">Ask Creative Assistant…</text>
+  </g>
+</svg>

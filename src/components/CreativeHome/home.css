@@ -659,3 +659,11 @@
     font-size: 0.875rem;
   }
 }
+
+.creative-home .ai-device-image {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 16px;
+}
