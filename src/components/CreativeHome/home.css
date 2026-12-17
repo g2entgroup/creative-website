@@ -228,10 +228,8 @@
 @media (max-width: 740px) {
   .creative-home > header {
     height: auto;
-    flex-direction: column;
     justify-content: center;
-    gap: 8px;
-    padding-block: 10px 12px;
+    padding-block: 4px;
   }
   .creative-home > header > nav {
     flex-wrap: wrap;
@@ -245,9 +243,7 @@
     min-height: 44px;
   }
   .creative-home > header > .btn {
-    height: 44px;
-    font-size: 0.83rem;
-    padding: 0 14px;
+    display: none;
   }
   .creative-home .hero {
     padding: 56vw 5% 36px;
