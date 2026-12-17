@@ -408,15 +408,25 @@ export default function CreativeHome() {
               the job.
             </p>
             <div className="ai-device-story">
-              <img
-                className="ai-device-image"
-                src="/img/creative-home/pocket-device.svg"
-                width={640}
-                height={420}
-                loading="lazy"
-                decoding="async"
-                alt="Illustration of the Creative AI pocket device, showing Creative Assistant, Creative TV, and Mixtape."
-              />
+              <div className="ai-device-media">
+                <img
+                  className="ai-device-image"
+                  src="/img/creative-home/pocket-device.svg"
+                  width={640}
+                  height={420}
+                  loading="lazy"
+                  decoding="async"
+                  alt="Illustration of the Creative AI pocket device, showing Creative Assistant, Creative TV, and Mixtape."
+                />
+                <div className="ai-cta-row">
+                  <a
+                    className={'btn ai-cta'}
+                    href={'https://agents.creativeplatform.xyz/'}
+                  >
+                    Explore the Creative AI device
+                  </a>
+                </div>
+              </div>
               <p>
                 <strong>The pocket device:</strong>
                 {
@@ -424,14 +434,6 @@ export default function CreativeHome() {
                 }
               </p>
             </div>
-          </div>
-          <div className="ai-cta-row">
-            <a
-              className={'btn ai-cta'}
-              href={'https://agents.creativeplatform.xyz/'}
-            >
-              Explore the Creative AI device
-            </a>
           </div>
         </section>
         <section id={'faq'}>
