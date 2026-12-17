@@ -8,24 +8,19 @@ export default function CreativeHome() {
   return (
     <div className="creative-home" id="top" ref={root}>
       <header>
-        <a className={'brand'} href={'#top'}>
-          <img src={'/img/creative-home/logo.svg'} width={'46'} alt={''} />
-          <img src={'/img/creative-home/creative.svg'} alt={'CREATIVE'} />
-        </a>
-        <nav id={'nav'} aria-label={'Main navigation'}>
+        <nav id="homepage-nav" aria-label="Homepage sections">
           <a href={'#apps'}>Apps</a>
           <a href={'#read'}>{'News & Books'}</a>
           <a href={'#creative-ai'}>Creative AI</a>
           <a href={'#faq'}>FAQ</a>
-          <a href={'/sitemap'}>Docs</a>
         </nav>
         <a className={'btn'} href={'https://tv.creativeplatform.xyz'}>
           Launch Creative TV
         </a>
         <button
-          aria-label={'Menu'}
+          aria-label="Homepage sections menu"
           aria-expanded={'false'}
-          aria-controls={'nav'}
+          aria-controls="homepage-nav"
           type={'button'}
         >
           ☰

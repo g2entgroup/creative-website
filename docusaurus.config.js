@@ -204,41 +204,6 @@ const config = {
           },
           {
             type: 'dropdown',
-            label: 'Creative Products',
-            position: 'right',
-            items: [
-              {
-                href: "https://tv.creativeplatform.xyz",
-                label: "TV",
-              },
-              {
-                href: "https://finance.creativeplatform.xyz",
-                label: "Finance",
-              },
-              {
-                href: "https://air.creativeplatform.xyz",
-                label: "Mixtape",
-              },
-              {
-                href: "https://create.creativeplatform.xyz",
-                label: "Pixels",
-              },
-              {
-                href: "https://beatme.creativeplatform.xyz",
-                label: "Beat Me",
-              },
-              {
-                href: "https://books.creativeplatform.xyz",
-                label: "Books",
-              },
-              // {
-              //   href: "https://app.creativeplatform.xyz",
-              //   label: "Terminal",
-              // }
-            ],
-          },
-          {
-            type: 'dropdown',
             label: 'Docs',
             position: 'right',
             items: [
