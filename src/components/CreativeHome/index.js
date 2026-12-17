@@ -407,21 +407,23 @@ export default function CreativeHome() {
               releases, organize their next steps, and find the right tools for
               the job.
             </p>
-            <p>
-              <strong>The pocket device:</strong>
-              {
-                ' The Android device brings the Creative Assistant, Creative TV Agent, and Mixtape Agent together in one place. See the rollout page for Founders Batch details.'
-              }
-            </p>
-            <img
-              className="ai-device-image"
-              src="/img/creative-home/pocket-device.svg"
-              width={640}
-              height={420}
-              loading="lazy"
-              decoding="async"
-              alt="Illustration of the Creative AI pocket device, showing Creative Assistant, Creative TV, and Mixtape."
-            />
+            <div className="ai-device-story">
+              <img
+                className="ai-device-image"
+                src="/img/creative-home/pocket-device.svg"
+                width={640}
+                height={420}
+                loading="lazy"
+                decoding="async"
+                alt="Illustration of the Creative AI pocket device, showing Creative Assistant, Creative TV, and Mixtape."
+              />
+              <p>
+                <strong>The pocket device:</strong>
+                {
+                  ' The Android device brings the Creative Assistant, Creative TV Agent, and Mixtape Agent together in one place. See the rollout page for Founders Batch details.'
+                }
+              </p>
+            </div>
             <div>
               <a
                 className={'btn ai-cta'}
