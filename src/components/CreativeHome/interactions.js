@@ -2,38 +2,6 @@ export function bindHomepageInteractions(root) {
   const controller = new AbortController();
   const options = { signal: controller.signal };
   const byId = (id) => root.querySelector('#' + id);
-  const menu = root.querySelector('header button');
-  const links = root.querySelector('header nav');
-
-  function toggleMenu(open) {
-    links.classList.toggle('open', open);
-    menu.setAttribute('aria-expanded', String(open));
-    menu.textContent = open ? '×' : '☰';
-  }
-
-  menu.addEventListener(
-    'click',
-    () => toggleMenu(!links.classList.contains('open')),
-    options,
-  );
-  links.addEventListener(
-    'click',
-    (event) => {
-      if (event.target.closest('a')) toggleMenu(false);
-    },
-    options,
-  );
-  root.addEventListener(
-    'keydown',
-    (event) => {
-      if (event.key === 'Escape' && links.classList.contains('open')) {
-        toggleMenu(false);
-        menu.focus();
-      }
-    },
-    options,
-  );
-
   const tabs = [...root.querySelectorAll('#roles [role="tab"]')];
   function selectRole(index, focus) {
     tabs.forEach((tab, i) => {
