@@ -19,6 +19,7 @@ const SITE_SECTIONS = [
   {
     title: 'Documentation',
     links: [
+      {label: 'Search the docs', to: '/search'},
       {label: 'Community Docs', to: '/community/intro'},
       {label: 'Creative TV Docs', to: '/creativetv/intro'},
       {label: 'Creative Finance Docs', to: '/finance/intro'},

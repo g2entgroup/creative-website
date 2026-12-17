@@ -701,3 +701,8 @@
   justify-content: center;
   width: 100%;
 }
+
+/* The homepage has its own header; keep the shared nav on all other pages. */
+#__docusaurus:has(> .creative-home-layout) > nav.navbar {
+  display: none;
+}
