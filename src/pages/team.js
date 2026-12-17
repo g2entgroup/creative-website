@@ -1,3 +1,4 @@
+import SiteLink from '../components/SiteLink';
 import React from 'react';
 import Layout from '@theme/Layout';
 
@@ -28,13 +29,12 @@ export default function TeamPage() {
                 </p>
               </div>
               <div className="card__footer">
-                <a
+                <SiteLink
                   className="button button--secondary"
                   href="https://www.linkedin.com/in/gawain-bracy-ii/"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                >
                   View Gawain’s LinkedIn profile
-                </a>
+                </SiteLink>
               </div>
             </article>
           </div>
@@ -56,13 +56,12 @@ export default function TeamPage() {
                 </p>
               </div>
               <div className="card__footer">
-                <a
+                <SiteLink
                   className="button button--secondary"
                   href="https://www.linkedin.com/in/anupadasgupta/"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                >
                   View Anupa’s LinkedIn profile
-                </a>
+                </SiteLink>
               </div>
             </article>
           </div>
