@@ -396,6 +396,10 @@
   display: grid;
   gap: 16px;
 }
+.creative-home .ai-copy > p,
+.creative-home .ai-device-story > p {
+  font-size: clamp(1.25rem, calc(1rem + 0.55vw), 1.5rem);
+}
 .creative-home a:focus-visible,
 .creative-home button:focus-visible,
 .creative-home summary:focus-visible {
