@@ -384,6 +384,9 @@
   }
 }
 @media (max-width: 740px) {
+  .creative-home #apps > h2 > .apps-heading-second-line {
+    display: block;
+  }
   .creative-home #apps .grid,
   .creative-home .editorial,
   .creative-home #creative-ai {
