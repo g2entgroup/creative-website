@@ -12,6 +12,7 @@ const SITE_SECTIONS = [
       {label: 'Fans', to: '/fans'},
       {label: 'Brands', to: '/brands'},
       {label: 'How it Works', to: '/how-it-works'},
+      {label: 'Team', to: '/team'},
       {label: 'SMS Opt-In', to: '/sms'},
     ],
   },
@@ -50,7 +51,7 @@ const SITE_SECTIONS = [
     links: [
       {label: 'Creative TV', href: 'https://tv.creativeplatform.xyz'},
       {label: 'Finance', href: 'https://finance.creativeplatform.xyz'},
-      {label: 'Mixtape', href: 'https://air.creativeplatform.xyz'},
+      {label: 'Mixtape', href: 'https://mixtape.creativeplatform.xyz'},
       {label: 'Pixels', href: 'https://create.creativeplatform.xyz'},
       {label: 'Beat Me', href: 'https://beatme.creativeplatform.xyz'},
       {label: 'Books', href: 'https://books.creativeplatform.xyz'},
