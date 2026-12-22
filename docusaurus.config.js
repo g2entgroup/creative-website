@@ -204,6 +204,7 @@ const config = {
             label: 'Merch',
             position: 'right',
           },
+          {type: 'custom-apps', position: 'right'},
           {
             type: 'dropdown',
             label: 'Docs',
