@@ -15,9 +15,6 @@ export default function CreativeHome() {
           <SiteLink href={'#creative-ai'}>Creative AI</SiteLink>
           <SiteLink href={'#faq'}>FAQ</SiteLink>
         </nav>
-        <SiteLink className={'btn'} href={'https://tv.creativeplatform.xyz'}>
-          Launch Creative TV
-        </SiteLink>
       </header>
       <main>
         <div className={'hero'}>
