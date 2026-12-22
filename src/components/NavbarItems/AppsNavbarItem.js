@@ -4,7 +4,7 @@ import React, {useRef} from 'react';
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
 import {
   faNewspaper, faBookOpen, faTv, faRobot, faLandmark,
-  faCompactDisc, faGamepad, faXmark,
+  faCompactDisc, faXmark,
 } from '@fortawesome/free-solid-svg-icons';
 import styles from './AppsNavbarItem.module.css';
 
@@ -15,7 +15,6 @@ const apps = [
   ['Pixels', 'create', faRobot, 'Create videos with AI'],
   ['Finance', 'finance', faLandmark, 'Manage your creative finances'],
   ['Mixtape', 'mixtape', faCompactDisc, 'Create and share playlists'],
-  ['Beat Me', 'beatme', faGamepad, 'Play rhythm challenges'],
 ];
 
 export default function AppsNavbarItem({mobile}) {
