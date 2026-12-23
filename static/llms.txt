@@ -1,0 +1,50 @@
+# Creative Platform
+
+> Creator-owned media, programmable IP, AI creative workflows, and non-custodial finance tools for independent musicians, filmmakers, podcasters, and digital artists.
+
+Creative Platform (software by Creative Platform, Inc.; community & governance by Creative Organization DAO LLC) builds interconnected web applications on Base that let creators own their work, automate collaborator splits, and monetize directly with fans and brands.
+
+## Core Pages
+
+- [Home](https://creativeplatform.xyz/): Overview of Creative Platform products, mission, and ecosystem.
+- [Creators](https://creativeplatform.xyz/creators): Tools for independent musicians, filmmakers, podcasters, and digital artists.
+- [Fans](https://creativeplatform.xyz/fans): Discovery, collecting, meTokens, and community participation.
+- [Brands](https://creativeplatform.xyz/brands): Transparent creator sponsorships and partnership workflows.
+- [How It Works](https://creativeplatform.xyz/how-it-works): Step-by-step architecture from account abstraction to DAO governance.
+- [Blog & Guides](https://creativeplatform.xyz/blog): Original essays and practical guides for creators, fans, and brands.
+- [FAQ](https://creativeplatform.xyz/faq): Frequently asked questions about the ecosystem.
+- [Team](https://creativeplatform.xyz/team): Leadership and contributors behind Creative Platform.
+- [Contact](https://creativeplatform.xyz/contact): Support, partnerships, press, and legal contact information.
+- [XML Sitemap](https://creativeplatform.xyz/sitemap.xml): Full index of canonical pages.
+
+## Documentation
+
+- [Community Docs](https://creativeplatform.xyz/community/intro): Platform overview, architecture, and roadmap.
+- [Creative TV Docs](https://creativeplatform.xyz/creativetv/intro): Decentralized video hosting, Livepeer livestreaming, token-gating, and Story Protocol IP.
+- [Creative Finance Docs](https://creativeplatform.xyz/finance/intro): Non-custodial Base treasury, USDC on-ramping, Aave/Yearn vaults, risk controls, and tax exports.
+- [Smart Contract Deployments](https://creativeplatform.xyz/community/networks/deployments): Mainnet addresses across Base, Polygon, Optimism, and Arbitrum.
+- [Creator Onboarding Guide](https://creativeplatform.xyz/community/tutorials/creator-guide): End-to-end guide for launching on Creative Platform.
+- [Brand Partnership Guide](https://creativeplatform.xyz/community/tutorials/brand-guide): Guide for planning transparent creator campaigns.
+
+## Selected Blog Guides
+
+- [Editing Video Locally in the Browser (Pixels)](https://creativeplatform.xyz/blog/browser-video-editing-local-first-pixels)
+- [Human Music Curation & Mixtapes](https://creativeplatform.xyz/blog/music-curation-mixtapes-direct-discovery)
+- [Music & Video Collaborator Splits Before Release Day](https://creativeplatform.xyz/blog/music-and-video-collaborator-splits-guide)
+- [Portable Membership Keys & meTokens](https://creativeplatform.xyz/blog/direct-fan-memberships-unlock-protocol-metokens)
+- [Transparent Brand-Creator Sponsorships](https://creativeplatform.xyz/blog/transparent-brand-creator-sponsorships)
+- [Creative Organization DAO Governance Guide](https://creativeplatform.xyz/blog/creative-organization-dao-governance-guide)
+- [AI Workflows & C2PA Content Provenance](https://creativeplatform.xyz/blog/ai-agents-and-content-provenance)
+- [Account Abstraction for Creative Communities](https://creativeplatform.xyz/blog/account-abstraction-for-creative-communities)
+- [Managing Creator Revenue on Base](https://creativeplatform.xyz/blog/managing-creator-revenue-on-base)
+- [Decentralized Video Streaming Guide](https://creativeplatform.xyz/blog/decentralized-video-streaming-guide)
+- [Owning Your Craft with Programmable IP](https://creativeplatform.xyz/blog/owning-your-craft-programmable-ip)
+
+## Ecosystem Apps
+
+- [Creative TV](https://tv.creativeplatform.xyz/): Decentralized video hosting, livestreaming, and programmable IP.
+- [Creative Finance](https://finance.creativeplatform.xyz/): Non-custodial USDC finance, yield vaults, and tax-ready exports on Base.
+- [Creative Mixtape](https://mixtape.creativeplatform.xyz/): Music curation, reusable song libraries, and radio stations.
+- [Creative Pixels](https://create.creativeplatform.xyz/): Browser-based local-first multi-track video editor.
+- [Dear Creative](https://news.creativeplatform.xyz/): Publication for independent creators and onchain builders.
+- [Creative Books](https://books.creativeplatform.xyz/): Read and publish independent books.
