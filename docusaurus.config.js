@@ -19,6 +19,14 @@ const config = {
       crossorigin: 'anonymous',
     },
   ],
+  headTags: [
+    {
+      tagName: 'style',
+      attributes: {},
+      innerHTML:
+        "@font-face{font-family:'Conthrax';src:url('/fonts/ConthraxSb-Regular.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;}",
+    },
+  ],
   onBrokenLinks: 'throw',
   markdown: {
     hooks: {
