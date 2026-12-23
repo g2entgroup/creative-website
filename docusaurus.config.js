@@ -26,6 +26,45 @@ const config = {
       innerHTML:
         "@font-face{font-family:'Conthrax';src:url('/fonts/ConthraxSb-Regular.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;}",
     },
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'twitter:card',
+        content: 'summary_large_image',
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {
+        type: 'application/ld+json',
+      },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Organization',
+            name: 'Creative Platform',
+            url: 'https://creativeplatform.xyz/',
+            logo: 'https://creativeplatform.xyz/img/Creative_logo.png',
+            email: 'creatives@creativeplatform.xyz',
+            sameAs: [
+              'https://github.com/creativeplatform',
+              'https://www.linkedin.com/company/creativeplatform',
+              'https://www.instagram.com/creativecrtv',
+              'https://farcaster.xyz/thecreative.eth',
+              'https://discord.com/servers/creative-779364937503604777',
+            ],
+          },
+          {
+            '@type': 'WebSite',
+            name: 'Creative Platform',
+            url: 'https://creativeplatform.xyz/',
+            description:
+              'Creator-owned media, programmable IP, AI creative workflows, and non-custodial finance tools for independent creators, fans, and brands.',
+          },
+        ],
+      }),
+    },
   ],
   onBrokenLinks: 'throw',
   markdown: {
