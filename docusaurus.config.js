@@ -114,14 +114,6 @@ const config = {
         sidebarCollapsible: true,
       },
     ],
-    function reorderNavbarPlugin() {
-      return {
-        name: 'reorder-navbar',
-        getClientModules() {
-          return [require.resolve('./src/client-modules/reorderNavbar.js')];
-        },
-      };
-    },
   ],
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
@@ -168,6 +160,8 @@ const config = {
         logo: {
           alt: 'Creative Logo',
           src: 'img/Creative_logo-200.svg',
+          width: 39,
+          height: 32,
         },
         items: [
           {

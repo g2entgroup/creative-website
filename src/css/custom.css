@@ -39,7 +39,7 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
 /* Conthrax font - SemiBold Regular */
 @font-face {
   font-family: 'Conthrax';
-  src: url('./fonts/ConthraxSb-Regular.otf') format('opentype');
+  src: url('./fonts/ConthraxSb-Regular.woff2') format('woff2');
   font-weight: 600;
   font-style: normal;
   font-display: swap;
@@ -51,11 +51,16 @@ html[data-theme='dark'] .docusaurus-highlight-code-line {
   font-family: 'Conthrax', sans-serif;
 }
 
-/* Reorder navbar items: Launch Apps, Color Mode Toggle, Search */
-/* The actual reordering is handled by src/client-modules/reorderNavbar.js */
+/* Keep Color Mode Toggle before Search and Search last without mutating DOM during hydration */
 .navbar__items--right {
   display: flex;
   align-items: center;
+}
+.navbar__items--right > [class*='colorModeToggle'] {
+  order: 1;
+}
+.navbar__items--right > [class*='navbarSearchContainer'] {
+  order: 2;
 }
 
 /*--------------------------------------------------------------

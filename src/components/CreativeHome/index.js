@@ -18,7 +18,18 @@ export default function CreativeHome() {
       </header>
       <main>
         <div className={'hero'}>
-          <img src={'/img/creative-home/artist.webp'} alt={''} />
+          <img
+            src={'/img/creative-home/artist-1340.webp'}
+            srcSet={
+              '/img/creative-home/artist-640.webp 640w, /img/creative-home/artist-960.webp 960w, /img/creative-home/artist-1340.webp 1340w, /img/creative-home/artist.webp 1774w'
+            }
+            sizes={'100vw'}
+            width={1774}
+            height={887}
+            decoding={'async'}
+            alt={''}
+            {...{ fetchpriority: 'high' }}
+          />
           <h1>
             Create.
             <br />

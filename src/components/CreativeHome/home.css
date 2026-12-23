@@ -76,6 +76,7 @@
   isolation: isolate;
   padding: 5vw 6%;
   background: var(--coral);
+  color: #10100e;
   min-height: 49vw;
   display: flex;
   flex-direction: column;
