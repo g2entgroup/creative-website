@@ -1,5 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
 import { Container } from 'react-bootstrap';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCheckCircle } from '@fortawesome/free-solid-svg-icons';
@@ -67,6 +68,36 @@ export default function Brands() {
                   <span>
                     <strong>Verified Partnership:</strong> A &quot;Certified Brand&quot; status that builds trust with our creator and fan community.
                   </span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="brands-page__section">
+              <h2 className="brands-page__section-title">Next Steps &amp; Resources</h2>
+              <p>
+                Planning a creator partnership starts with clear campaign objectives, transparent
+                deliverables, and verified content provenance. Review our brand guide to see how
+                Unlock Protocol passes, Story Protocol rights records, C2PA metadata, and USDC
+                settlement streamline collaborations from brief to reporting.
+              </p>
+              <ul className="brands-page__features-list">
+                <li>
+                  <Link to="/community/tutorials/brand-guide">Brand Partnership Guide</Link> — Planning campaigns, provenance, and settlement
+                </li>
+                <li>
+                  <Link to="/creativetv/monetization-and-ip">Monetization, Splits &amp; Programmable IP</Link> — Rights clarity and automated splits
+                </li>
+                <li>
+                  <Link to="/finance/memberships-and-risk">Memberships, Risk Controls &amp; Reporting</Link> — Fee tiers and CSV/PDF reporting
+                </li>
+                <li>
+                  <Link to="/blog/transparent-brand-creator-sponsorships">Transparent Brand-Creator Sponsorships</Link> — Briefs, rights clarity, and USDC settlement
+                </li>
+                <li>
+                  <Link to="/blog/ai-agents-and-content-provenance">AI Workflows &amp; C2PA Content Provenance</Link> — Why authenticity matters for brands
+                </li>
+                <li>
+                  <Link to="/contact">Contact Us</Link> · <Link to="/how-it-works">How It Works</Link>
                 </li>
               </ul>
             </div>

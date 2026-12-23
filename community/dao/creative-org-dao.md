@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ### Get Involved
 
-Ready to have your say in the future of creativity? [Become a member](https://creativeplatform.xyz/blog) and join the revolution with your vote!
+Ready to have your say in the future of creativity? [Explore creator memberships](/creators) and join the revolution with your vote!
 
 ---
 

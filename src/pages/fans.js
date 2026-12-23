@@ -1,5 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
 import { Container } from 'react-bootstrap';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCheckCircle } from '@fortawesome/free-solid-svg-icons';
@@ -78,6 +79,39 @@ export default function Fans() {
               <p className="fans-page__disclaimer">
                 Holding a meToken is for access and community participation—not an investment or ownership stake in a creator.
               </p>
+            </div>
+
+            <div className="fans-page__section">
+              <h2 className="fans-page__section-title">Next Steps &amp; Resources</h2>
+              <p>
+                Explore original releases on Creative TV without needing browser extensions or seed
+                phrases. As you discover artists you want to back, Unlock Protocol memberships and
+                creator meTokens give you verifiable access to live events, behind-the-scenes
+                content, and community governance on Base.
+              </p>
+              <ul className="fans-page__features-list">
+                <li>
+                  <Link to="/how-it-works">How It Works</Link> — Learn how smart accounts, memberships, and governance connect
+                </li>
+                <li>
+                  <Link to="/creativetv/intro">Creative TV Documentation</Link> — Discover livestreams and token-gated premieres
+                </li>
+                <li>
+                  <Link to="/finance/intro">Creative Finance Documentation</Link> — Understand USDC wallets, fee tiers, and risk controls
+                </li>
+                <li>
+                  <Link to="/community/dao/community">Community &amp; Contributors</Link> — Join monthly community calls and Snapshot votes
+                </li>
+                <li>
+                  <Link to="/blog/direct-fan-memberships-unlock-protocol-metokens">Portable Membership Keys &amp; meTokens</Link> — Direct patronage vs. closed platforms
+                </li>
+                <li>
+                  <Link to="/blog/music-curation-mixtapes-direct-discovery">Human Music Curation &amp; Mixtapes</Link> — Moving beyond passive algorithms
+                </li>
+                <li>
+                  <Link to="/blog">Blog &amp; Guides</Link> · <Link to="/contact">Contact Us</Link>
+                </li>
+              </ul>
             </div>
           </div>
         </Container>

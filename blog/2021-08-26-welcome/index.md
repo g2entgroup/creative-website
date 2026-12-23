@@ -1,20 +1,24 @@
 ---
 slug: welcome
-title: 👋🏽 Welcome
+title: Welcome to Creative Organization DAO
+description: An introduction to Creative Organization DAO, our mission for independent creators, and how our open ecosystem connects artists, fans, and brands.
 authors: [g2]
 tags: [hello, creative]
 ---
 
 ![The Stage Is Yours](./animated-creative-Discord-Profile-Banner.gif)
 
-**Welcome to Creative Organization DAO**, a decentralized community and platform for creatives, investors, fans, and brands alike!
+**Welcome to Creative Organization DAO**, a community-owned ecosystem built to help independent musicians, filmmakers, podcasters, and digital artists retain ownership of their craft and collaborate directly with fans and brands.
 
-Whether you're an artist looking to gain financial independence and showcase your work, an investor seeking innovative opportunities, a fan of the creative arts, or a brand looking to support and collaborate with talented individuals, you've come to the right place.
+<!-- truncate -->
 
-<!--truncate-->
+Traditional entertainment platforms were designed to capture distribution first and treat creators as replaceable suppliers. Our community-driven model starts from the opposite premise: when artists own their intellectual property, control their audience relationships, and share revenue transparently with collaborators, the entire creative economy becomes healthier and more durable.
 
-Our community-driven model is founded on principles of collaboration, transparency, and fairness, and we're committed to empowering and supporting creatives of all kinds. We offer a range of decentralized platforms and tools, including a metaverse for social events and showcasing 3D creative works, a video livestreaming platform, direct funding opportunities through brand campaigns, and much more.
+Across the Creative Platform suite, we build practical, accessible tools designed to work without unnecessary technical friction:
 
-Join us in revolutionizing creativity and taking the industry to new heights. Let's work together to achieve financial independence, showcase our talents, and create a vibrant and supportive community that nurtures creativity in all its forms.
+- **[Creative TV](/creativetv/intro):** Decentralized video hosting, Livepeer-powered livestreaming, token-gated premieres, and programmable IP workflows.
+- **[Creative Finance](/finance/intro):** Non-custodial treasury tools on Base for managing USDC earnings, swapping creator tokens, evaluating transparent DeFi vaults, and exporting tax-ready reports.
+- **Creative Pixels & Mixtape:** Focused creative apps supporting AI-assisted visual production and decentralized audio curation.
+- **Governance & Community:** Gasless Snapshot voting and open community calls where members help prioritize what ships next.
 
-Thank you for being a part of Creative Organization DAO. Together, we can achieve greatness!
+Whether you are an independent artist exploring new distribution models, a brand seeking transparent creator partnerships, or a developer interested in Web3 media infrastructure, you are welcome here. Explore the [Creator Onboarding Guide](/community/tutorials/creator-guide), browse our [documentation](/community/intro), or say hello in the [Creative Discord](https://discord.com/servers/creative-779364937503604777).

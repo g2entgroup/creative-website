@@ -1,5 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
 import { Container } from 'react-bootstrap';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCheckCircle } from '@fortawesome/free-solid-svg-icons';
@@ -76,6 +77,40 @@ export default function Creators() {
                   <span>
                     <strong>Prediction Markets:</strong> Fans call your next milestone and ride along with your journey.
                   </span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="creators-page__section">
+              <h2 className="creators-page__section-title">Next Steps &amp; Resources</h2>
+              <p>
+                Getting started takes only a few minutes: sign in with email or social login via
+                Alchemy Account Kit, publish your first video using Livepeer&apos;s resumable upload
+                pipeline, and register your rights or collaborator splits on Base before promoting
+                your release. When earnings arrive, track balances and export clean records through
+                Creative Finance.
+              </p>
+              <ul className="creators-page__features-list">
+                <li>
+                  <Link to="/community/tutorials/creator-guide">Creator Onboarding Guide</Link> — Step-by-step setup walkthrough
+                </li>
+                <li>
+                  <Link to="/creativetv/intro">Creative TV Documentation</Link> — Uploading, livestreaming, and token-gating
+                </li>
+                <li>
+                  <Link to="/creativetv/monetization-and-ip">Monetization, Splits &amp; Programmable IP</Link> — Story Protocol, meTokens, and splits
+                </li>
+                <li>
+                  <Link to="/finance/intro">Creative Finance Documentation</Link> — USDC management, vaults, and tax exports
+                </li>
+                <li>
+                  <Link to="/blog/music-and-video-collaborator-splits-guide">Collaborator Splits Before Release Day</Link> — Structuring fair splits and metadata
+                </li>
+                <li>
+                  <Link to="/blog/browser-video-editing-local-first-pixels">Editing Video Locally With Pixels</Link> — WebGPU and WebCodecs without cloud uploads
+                </li>
+                <li>
+                  <Link to="/how-it-works">How It Works</Link> · <Link to="/blog">Blog &amp; Guides</Link> · <Link to="/contact">Contact Us</Link>
                 </li>
               </ul>
             </div>
