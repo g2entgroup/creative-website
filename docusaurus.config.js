@@ -42,7 +42,10 @@ const config = {
           sidebarCollapsible: true,
         },
         blog: {
-
+          showReadingTime: true,
+          postsPerPage: 10,
+          blogTitle: 'Creative Platform Blog',
+          blogDescription: 'Guides, tutorials, and essays on independent creator ownership, decentralized streaming, programmable IP, and creator finance.',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
@@ -51,12 +54,12 @@ const config = {
           lastmod: 'date',
           changefreq: 'weekly',
           priority: 0.5,
-          ignorePatterns: ['/tags/**', '/search', '/404.html'],
+          ignorePatterns: ['/tags/**', '/blog/tags/**', '/blog/archive', '/blog/authors', '/blog/authors/**', '/blog/page/**', '/search', '/404.html'],
           filename: 'sitemap.xml',
           createSitemapItems: async ({siteConfig, routes, defaultCreateSitemapItems}) => {
             const items = await defaultCreateSitemapItems({siteConfig, routes});
-            const highPriority = ['/', '/creators', '/fans', '/brands', '/how-it-works'];
-            const mediumPriority = ['/community/intro', '/creativetv/intro', '/finance/intro', '/sitemap'];
+            const highPriority = ['/', '/creators', '/fans', '/brands', '/how-it-works', '/blog'];
+            const mediumPriority = ['/community/intro', '/creativetv/intro', '/finance/intro', '/sitemap', '/contact', '/team', '/faq'];
 
             return items.map((item) => {
               const path = new URL(item.url).pathname.replace(/\/$/, '') || '/';
@@ -188,6 +191,11 @@ const config = {
             position: 'left',
           },
           {
+            to: '/blog',
+            label: 'Blog',
+            position: 'left',
+          },
+          {
             href: 'https://news.creativeplatform.xyz/subscribe',
             label: 'News',
             className: 'creative-family-link',
@@ -213,6 +221,14 @@ const config = {
               {
                 label: 'Community Docs',
                 to: '/community/intro',
+              },
+              {
+                label: 'Creative TV Docs',
+                to: '/creativetv/intro',
+              },
+              {
+                label: 'Creative Finance Docs',
+                to: '/finance/intro',
               },
               {
                 label: 'Whitepaper',
@@ -254,9 +270,7 @@ const config = {
               },
               {
                 label: 'Blog',
-                href: 'https://blog.creativeplatform.xyz',
-                className: 'creative-family-link',
-                'aria-label': 'Blog (opens in a new tab)',
+                to: '/blog',
               },
               {
                 label: 'Sitemap',
@@ -274,6 +288,10 @@ const config = {
               {
                 label: 'Team',
                 to: '/team',
+              },
+              {
+                label: 'Contact',
+                to: '/contact',
               },
               {
                 label: 'Farcaster',

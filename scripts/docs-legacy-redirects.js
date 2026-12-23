@@ -68,6 +68,24 @@ function staticLegacyDocsRedirects() {
     );
   }
 
+  // Redirects for consolidated/replaced docs and removed legacy blog/versioned routes.
+  rules.push(
+    {from: '/community/contracts/address', to: '/community/networks/deployments'},
+    {from: '/community/networks/arbitrum', to: '/community/networks/deployments'},
+    {from: '/community/networks/base', to: '/community/networks/deployments'},
+    {from: '/community/networks/optimism', to: '/community/networks/deployments'},
+    {from: '/community/networks/polygon', to: '/community/networks/deployments'},
+    {from: '/community/contracts/chainlink/vrf', to: '/community/contracts/chainlink'},
+    {from: '/community/contracts/chainlink/twitter-verify', to: '/community/contracts/chainlink'},
+    {from: '/community/contributing/discord', to: '/community/dao/community'},
+    {from: '/community/tutorial-basics/creator-tutorial', to: '/community/tutorials/creator-guide'},
+    {from: '/community/tutorial-basics/brand-tutorial', to: '/community/tutorials/brand-guide'},
+    {from: '/creativetv/next/intro', to: '/creativetv/intro'},
+    {from: '/blog/brand-membership', to: '/blog/direct-fan-memberships-unlock-protocol-metokens'},
+    {from: '/blog/creator-membership', to: '/blog/direct-fan-memberships-unlock-protocol-metokens'},
+    {from: '/blog/investor-membership', to: '/blog/direct-fan-memberships-unlock-protocol-metokens'},
+  );
+
   return rules;
 }
 
