@@ -12,14 +12,20 @@ const config = {
   tagline: 'The Stage is YOURS',
   url: 'https://creativeplatform.xyz',
   baseUrl: '/',
-  scripts: [
-    {
-      src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7793099436624372',
-      async: true,
-      crossorigin: 'anonymous',
-    },
-  ],
   headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'google-adsense-account',
+        content: 'ca-pub-7793099436624372',
+      },
+    },
+    {
+      tagName: 'script',
+      attributes: {},
+      innerHTML:
+        "(function(){if(/(?:^|;\\s*)crtv_ad_free=1(?:;|$)/.test(document.cookie))return;var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7793099436624372';document.head.appendChild(s);})();",
+    },
     {
       tagName: 'style',
       attributes: {},
