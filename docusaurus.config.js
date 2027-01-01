@@ -112,7 +112,7 @@ const config = {
           createSitemapItems: async ({siteConfig, routes, defaultCreateSitemapItems}) => {
             const items = await defaultCreateSitemapItems({siteConfig, routes});
             const highPriority = ['/', '/creators', '/fans', '/brands', '/how-it-works', '/blog'];
-            const mediumPriority = ['/community/intro', '/creativetv/intro', '/finance/intro', '/sitemap', '/contact', '/team', '/faq'];
+            const mediumPriority = ['/about', '/community/intro', '/creativetv/intro', '/finance/intro', '/sitemap', '/contact', '/team', '/faq'];
 
             return items.map((item) => {
               const path = new URL(item.url).pathname.replace(/\/$/, '') || '/';
@@ -141,7 +141,12 @@ const config = {
     [
       '@docusaurus/plugin-client-redirects',
       {
-        redirects: staticLegacyDocsRedirects(),
+        redirects: [
+          ...staticLegacyDocsRedirects(),
+          {from: '/privacy', to: '/community/legal/privacy-policy'},
+          {from: '/terms', to: '/community/legal/terms-conditions'},
+          {from: '/cookies', to: '/community/legal/cookie-policy'},
+        ],
         createRedirects: createLegacyDocsRedirects,
       },
     ],
@@ -332,6 +337,10 @@ const config = {
           {
             title: 'Community',
             items: [
+              {
+                label: 'About',
+                to: '/about',
+              },
               {
                 label: 'Team',
                 to: '/team',

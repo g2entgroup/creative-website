@@ -6,7 +6,7 @@ sidebar_position: 3
 
 ## Cookie Policy for Creative Platform, Inc. and Creative Organization DAO LLC
 
-**Last updated: November 7, 2023**
+**Last updated: January 1, 2027**
 
 At Creative Platform, Inc. and Creative Organization DAO LLC, accessible from [https://creativeplatform.xyz](https://creativeplatform.xyz), one of our main priorities is the privacy of our visitors. This Cookie Policy document contains types of information that is collected and recorded by Creative Platform, Inc. and Creative Organization DAO LLC and how we use it.
 
@@ -24,21 +24,27 @@ The third-party cookies used on our websites are mainly for understanding how th
 
 ### What Types of Cookies We Use
 
-- **Essential:** Some cookies are essential for you to be able to experience the full functionality of our site. They allow us to maintain user sessions and prevent any security threats. They do not collect or store any personal information.
+- **Essential:** Some cookies are essential for you to be able to experience the full functionality of our site. They allow us to maintain user sessions, prevent security threats, and honor membership preferences (such as the `crtv_ad_free` cookie used to hide ads for eligible Creative members). They do not collect personal information for advertising.
 - **Statistics:** These cookies store information like the number of visitors to the website, the number of unique visitors, which pages of the website have been visited, the source of the visit, etc. This data helps us understand and analyze how well the website performs and where it needs improvement.
-- **Marketing:** Our website displays advertisements. These cookies are used to personalize the advertisements that we show to you so that they are meaningful to you. These cookies also help us keep track of the efficiency of these ad campaigns.
+- **Marketing:** Our website may display advertisements served by third-party advertising partners, including Google. These cookies may be used to personalize the advertisements shown to you and measure the effectiveness of ad campaigns.
 - **Functional:** These are the cookies that help certain non-essential functionalities on our website. These functionalities include embedding content like videos or sharing content of the website on social media platforms.
 - **Preferences:** These cookies help us store your settings and browsing preferences like language preferences so that you have a better and efficient experience on future visits to the website.
 
-### GDPR
+### Advertising Cookies and Third-Party Vendors
 
-- **Obtaining Consent:** Under GDPR, you must obtain clear and affirmative consent from users before any cookies are placed on their devices, except for strictly necessary cookies. This means having a cookie consent banner or pop-up when a user first visits the site, where they can choose to accept or reject cookies.
-- **Detailed Information:** You should provide detailed information about each cookie, including its purpose, type (e.g., session or persistent), and the data it tracks, as well as the retention period for the information collected.
-- **Third-Party Cookies:** If you use third-party cookies, you should identify these third parties and ensure they also comply with GDPR.
-- **User Control:** Users should be given the option to change their consent at any time. This means easy access to their current cookie preferences and the ability to adjust those settings.
-- **Data Protection Rights:** Inform users of their rights under GDPR regarding their personal data, such as the right to access, correct, delete, or transfer their data.
-- **Data Transfers:** If data collected by cookies is transferred outside the EU, you must inform users and ensure that the data is adequately protected.
-- **Contact Information:** Provide details on how users can contact you for more information about your cookie policy or to exercise their data protection rights.
+We may use third-party advertising companies, including Google, to serve ads when you visit our websites. These companies may use cookies or similar technologies to collect information about your visits to this and other websites in order to provide advertisements about goods and services that may be of interest to you.
+
+Google’s use of advertising cookies enables Google and its partners to serve ads based on your visit to our websites and other sites on the Internet. To learn more about how Google uses data when you use our websites, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites). You may opt out of personalized advertising through [Google My Ad Center](https://myadcenter.google.com/) (or [Google Ads Settings](https://adssettings.google.com/)). You may also opt out of some third-party vendors’ use of cookies for personalized advertising by visiting [www.aboutads.info](https://www.aboutads.info/).
+
+### European Economic Area, UK, and Switzerland (GDPR)
+
+Where required by applicable law, including in the European Economic Area, the United Kingdom, and Switzerland, we seek consent before setting non-essential cookies (such as analytics or advertising cookies) and limit non-consented cookies to those strictly necessary to operate our websites and honor your preferences.
+
+- **Cookie Categories and Third-Party Providers:** We describe the categories of cookies we use above and identify key third-party advertising and measurement practices here and in our [Privacy Policy](/community/legal/privacy-policy). Third-party providers, including Google, process information in accordance with their own privacy policies and applicable data-protection requirements.
+- **Managing or Withdrawing Consent:** You may adjust your cookie preferences at any time through your browser settings, and you may change or withdraw personalized advertising choices using [Google My Ad Center](https://myadcenter.google.com/) or [www.aboutads.info](https://www.aboutads.info/).
+- **Your Data Protection Rights:** Subject to applicable law, you may have the right to access, rectify, erase, restrict processing of, or request portability of your personal data, as well as the right to object to certain processing.
+- **International Data Transfers:** If information collected through cookies is transferred outside your region (including to the United States), we take steps to ensure it is handled with appropriate safeguards as described in our [Privacy Policy](/community/legal/privacy-policy).
+- **Contact:** To ask questions about this Cookie Policy or exercise your data-protection rights, contact us at [creatives@creativeplatform.xyz](mailto:creatives@creativeplatform.xyz).
 
 ### Your Choices Regarding Cookies
 
@@ -50,6 +56,6 @@ Please note that if you delete cookies or refuse to accept them, you might not b
 
 ### More Information
 
-For more general information on cookies, please read "[Cookie](https://developer.mozilla.org/en-US/docs/Glossary/Cookie)".
+For more general information on cookies, please read "[Cookie](https://developer.mozilla.org/en-US/docs/Glossary/Cookie)" and see our [Privacy Policy](/community/legal/privacy-policy).
 
 If you have any questions about this Cookie Policy, please contact us via email at [creatives@creativeplatform.xyz](mailto:creatives@creativeplatform.xyz).
