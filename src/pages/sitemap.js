@@ -9,6 +9,7 @@ const SITE_SECTIONS = [
     title: 'Main',
     links: [
       {label: 'Home', to: '/'},
+      {label: 'About', to: '/about'},
       {label: 'Creators', to: '/creators'},
       {label: 'Fans', to: '/fans'},
       {label: 'Brands', to: '/brands'},

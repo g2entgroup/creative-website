@@ -41,7 +41,7 @@ We may use cookies and similar technologies to operate our sites, remember prefe
 
 We may use third-party advertising companies, including Google, to serve ads when you visit our websites. These companies may use cookies or similar technologies to collect information about your visits to this and other websites in order to provide advertisements about goods and services that may be of interest to you.
 
-Google’s use of advertising cookies enables Google and its partners to serve ads based on your visit to our websites and other sites on the Internet. You may opt out of personalized advertising by visiting [Google Ads Settings](https://adssettings.google.com/). You may also be able to opt out of some third-party vendors’ use of cookies for personalized advertising by visiting [www.aboutads.info](https://www.aboutads.info/).
+Google’s use of advertising cookies enables Google and its partners to serve ads based on your visit to our websites and other sites on the Internet. To learn more about how Google uses data when you use our websites, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites). You may opt out of personalized advertising through [Google My Ad Center](https://myadcenter.google.com/) (or [Google Ads Settings](https://adssettings.google.com/)). You may also opt out of some third-party vendors’ use of cookies for personalized advertising by visiting [www.aboutads.info](https://www.aboutads.info/).
 
 You can manage or disable cookies through your browser settings. Disabling cookies may affect how some parts of our websites and services function.
 

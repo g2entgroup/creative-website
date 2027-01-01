@@ -7,6 +7,7 @@ Creative Platform (software by Creative Platform, Inc.; community & governance b
 ## Core Pages
 
 - [Home](https://creativeplatform.xyz/): Overview of Creative Platform products, mission, and ecosystem.
+- [About](https://creativeplatform.xyz/about): Mission, founder, operating entities, and overview of Creative Platform.
 - [Creators](https://creativeplatform.xyz/creators): Tools for independent musicians, filmmakers, podcasters, and digital artists.
 - [Fans](https://creativeplatform.xyz/fans): Discovery, collecting, meTokens, and community participation.
 - [Brands](https://creativeplatform.xyz/brands): Transparent creator sponsorships and partnership workflows.

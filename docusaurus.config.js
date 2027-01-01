@@ -112,7 +112,7 @@ const config = {
           createSitemapItems: async ({siteConfig, routes, defaultCreateSitemapItems}) => {
             const items = await defaultCreateSitemapItems({siteConfig, routes});
             const highPriority = ['/', '/creators', '/fans', '/brands', '/how-it-works', '/blog'];
-            const mediumPriority = ['/community/intro', '/creativetv/intro', '/finance/intro', '/sitemap', '/contact', '/team', '/faq'];
+            const mediumPriority = ['/about', '/community/intro', '/creativetv/intro', '/finance/intro', '/sitemap', '/contact', '/team', '/faq'];
 
             return items.map((item) => {
               const path = new URL(item.url).pathname.replace(/\/$/, '') || '/';

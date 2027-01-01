@@ -15,11 +15,13 @@ export default function AboutPage() {
         </p>
         <p>
           The platform brings together tools that creators often have to manage across separate
-          services: publishing music and video, reaching fans, receiving direct support,
-          organizing collaborators, and tracking earnings. Creative TV is the viewing and
+          services: publishing music and video, editing media, reaching fans, receiving direct
+          support, organizing collaborators, and tracking earnings. Creative TV is the viewing and
           discovery surface. Mixtape helps fans and curators build and share playlists. Creative
-          Finance helps creators understand payouts and available earnings. Dear Creative features
-          artists and the work behind their releases.
+          Pixels provides browser-based, local-first video editing and AI creative tools.
+          Creative Finance helps creators understand payouts and available earnings. Dear
+          Creative features artists and the work behind their releases, and Creative Books
+          supports independent reading and publishing.
         </p>
         <p>
           Creative was founded by music producer and technologist Gawain “G2” Bracy II. His
@@ -51,7 +53,8 @@ export default function AboutPage() {
         <p>
           Questions about Creative Platform can be sent to{' '}
           <a href="mailto:creatives@creativeplatform.xyz">creatives@creativeplatform.xyz</a>, or
-          see our <Link to="/contact">Contact page</Link>.
+          see our <Link to="/contact">Contact page</Link> and{' '}
+          <Link to="/team">Team page</Link>.
         </p>
       </main>
     </Layout>
