@@ -141,7 +141,12 @@ const config = {
     [
       '@docusaurus/plugin-client-redirects',
       {
-        redirects: staticLegacyDocsRedirects(),
+        redirects: [
+          ...staticLegacyDocsRedirects(),
+          {from: '/privacy', to: '/community/legal/privacy-policy'},
+          {from: '/terms', to: '/community/legal/terms-conditions'},
+          {from: '/cookies', to: '/community/legal/cookie-policy'},
+        ],
         createRedirects: createLegacyDocsRedirects,
       },
     ],
@@ -332,6 +337,10 @@ const config = {
           {
             title: 'Community',
             items: [
+              {
+                label: 'About',
+                to: '/about',
+              },
               {
                 label: 'Team',
                 to: '/team',

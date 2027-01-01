@@ -5,7 +5,7 @@ sidebar_position: 1
 ---
 # Privacy Policy for Creative Platform, Inc. and Creative Organization DAO LLC
 
-Effective Date: September 15, 2026
+Effective Date: January 1, 2027
 
 ## Introduction
 
@@ -36,6 +36,14 @@ When you use our services, certain information may be collected automatically, i
 ### 1.3 Cookies and Similar Technologies
 
 We may use cookies and similar technologies to operate our sites, remember preferences, and understand how our services are used. You can manage cookie preferences through your browser settings. For more detail, see our [Cookie Policy](/community/legal/cookie-policy).
+
+#### Advertising Cookies and Third-Party Vendors
+
+We may use third-party advertising companies, including Google, to serve ads when you visit our websites. These companies may use cookies or similar technologies to collect information about your visits to this and other websites in order to provide advertisements about goods and services that may be of interest to you.
+
+Google’s use of advertising cookies enables Google and its partners to serve ads based on your visit to our websites and other sites on the Internet. You may opt out of personalized advertising by visiting [Google Ads Settings](https://adssettings.google.com/). You may also be able to opt out of some third-party vendors’ use of cookies for personalized advertising by visiting [www.aboutads.info](https://www.aboutads.info/).
+
+You can manage or disable cookies through your browser settings. Disabling cookies may affect how some parts of our websites and services function.
 
 ### 1.4 Blockchain and Wallet Information
 
